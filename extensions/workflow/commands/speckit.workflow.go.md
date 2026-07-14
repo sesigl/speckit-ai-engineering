@@ -19,7 +19,7 @@ $ARGUMENTS
 
 You **MUST** consider the user input before proceeding (if not empty).
 
-The text the user typed after `/speckit.go` is their feature description: 1-2 bullet points of tasks, goals, and reasons. This is all the input you will get. Do not ask the user to repeat it.
+The text the user typed after `/speckit.workflow.go` is their feature description: 1-2 bullet points of tasks, goals, and reasons. This is all the input you will get. Do not ask the user to repeat it.
 
 ---
 

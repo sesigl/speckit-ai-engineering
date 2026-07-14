@@ -46,19 +46,19 @@ specify extension remove workflow
 
 1. **Never edit** stock Spec Kit command files in a project by hand — they get overwritten on upgrade.
 2. **Preset** = change *how* a core command works (`replace` / `append` / …).
-3. **Extension** = *add* namespaced capabilities (`speckit.go`, `speckit.qa`, …).
+3. **Extension** = *add* namespaced capabilities (`speckit.workflow.go`, `speckit.workflow.qa`, …).
 4. Project-specific paths (ports, skills, app names) are **resolved from `AGENTS.md` / project scripts** at runtime where possible; commands document defaults for monorepo-style apps.
 
 ## Commands (extension)
 
 | Slash command | Purpose |
 |---------------|---------|
-| `/speckit.go` | Fast-track: specify → clarify (≤3 Qs) → plan → BDD tasks |
-| `/speckit.ship` | Implement → simplify → verify-backend → QA → learnings |
-| `/speckit.qa` | Browser/E2E verification loop + TDD fix protocol |
-| `/speckit.verify-backend` | Diff-driven backend / architecture / compliance checks |
-| `/speckit.review` | Parallel security domain review |
-| `/speckit.simplify` | Parallel reuse / quality / efficiency review + fixes |
+| `/speckit.workflow.go` | Fast-track: specify → clarify (≤3 Qs) → plan → BDD tasks |
+| `/speckit.workflow.ship` | Implement → simplify → verify-backend → QA → learnings |
+| `/speckit.workflow.qa` | Browser/E2E verification loop + TDD fix protocol |
+| `/speckit.workflow.verify-backend` | Diff-driven backend / architecture / compliance checks |
+| `/speckit.workflow.review` | Parallel security domain review |
+| `/speckit.workflow.simplify` | Parallel reuse / quality / efficiency review + fixes |
 
 ## Development
 

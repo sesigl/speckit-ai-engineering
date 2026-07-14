@@ -2,7 +2,7 @@
 description: Verify implemented features via browser/E2E, fix issues with TDD, until a clean pass.
 handoffs:
   - label: Ship Report
-    agent: speckit.ship
+    agent: speckit.workflow.ship
     prompt: Continue ship pipeline after QA
 ---
 
@@ -122,4 +122,4 @@ Done only when all use cases pass in a single run with zero issues.
 
 ## Pipeline Complete
 
-This is the final step in the implementation pipeline: `/speckit.implement` → `/speckit.simplify` → `/speckit.verify-backend` → `/speckit.qa`. All stages have passed.
+This is the final step in the implementation pipeline: `/speckit.implement` → `/speckit.workflow.simplify` → `/speckit.workflow.verify-backend` → `/speckit.workflow.qa`. All stages have passed.

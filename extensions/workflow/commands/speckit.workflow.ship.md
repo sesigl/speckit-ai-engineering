@@ -69,7 +69,7 @@ Run `npm test -- --run` and `npm run lint`. On failure: **Analyzer** root causes
 
 ### Phase 5 — QA
 
-One implementer agent runs `/speckit.qa` (or executes the same protocol):
+One implementer agent runs `/speckit.workflow.qa` (or executes the same protocol):
 - Uses available browser tools; navigates to the project's local app URL from AGENTS.md / scripts
 - Tests all feature use cases end-to-end via the UI
 - For each issue: TDD fix cycle, then re-verify

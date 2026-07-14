@@ -61,4 +61,4 @@ When done, briefly summarize what was fixed (or confirm the code was already cle
 
 ## Next Step
 
-Once simplification is complete, recommend running `/speckit.verify-backend` then `/speckit.qa`.
+Once simplification is complete, recommend running `/speckit.workflow.verify-backend` then `/speckit.workflow.qa`.

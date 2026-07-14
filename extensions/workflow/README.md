@@ -4,12 +4,12 @@ Adds six Spec Kit commands for delivery after specify/plan/tasks:
 
 | Command | Role |
 |---------|------|
-| `/speckit.go` | Fast-track specify → clarify → plan → tasks |
-| `/speckit.ship` | Full implement → simplify → verify → QA pipeline |
-| `/speckit.qa` | Browser/E2E verification + TDD fix loop |
-| `/speckit.verify-backend` | Diff-based architecture & test verification |
-| `/speckit.review` | Parallel security domain review |
-| `/speckit.simplify` | Reuse / quality / efficiency cleanup |
+| `/speckit.workflow.go` | Fast-track specify → clarify → plan → tasks |
+| `/speckit.workflow.ship` | Full implement → simplify → verify → QA pipeline |
+| `/speckit.workflow.qa` | Browser/E2E verification + TDD fix loop |
+| `/speckit.workflow.verify-backend` | Diff-based architecture & test verification |
+| `/speckit.workflow.review` | Parallel security domain review |
+| `/speckit.workflow.simplify` | Reuse / quality / efficiency cleanup |
 
 ## Install
 
@@ -32,9 +32,9 @@ They are **not** hard-wired to a single app name. Where examples use monorepo pa
 
 ```
 /speckit.specify  →  /speckit.clarify  →  /speckit.plan  →  /speckit.tasks
-       └────────────── /speckit.go (fast-track) ──────────────┘
-/speckit.implement  →  /speckit.simplify  →  /speckit.verify-backend  →  /speckit.qa
-       └──────────────────────── /speckit.ship ────────────────────────┘
+       └────────────── /speckit.workflow.go (fast-track) ──────────────┘
+/speckit.implement  →  /speckit.workflow.simplify  →  /speckit.workflow.verify-backend  →  /speckit.workflow.qa
+       └──────────────────────── /speckit.workflow.ship ────────────────────────┘
 ```
 
 Pair with the **enhanced-clarify** preset from this repo for better clarification quality.

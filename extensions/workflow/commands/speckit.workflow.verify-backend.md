@@ -126,4 +126,4 @@ The following tables contain personal data and have GDPR implications. If any of
 
 ## Next Step
 
-Once backend verification passes, recommend running `/speckit.qa` for end-to-end browser verification.
+Once backend verification passes, recommend running `/speckit.workflow.qa` for end-to-end browser verification.
