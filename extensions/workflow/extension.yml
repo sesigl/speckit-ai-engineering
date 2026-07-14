@@ -1,0 +1,42 @@
+schema_version: "1.0"
+
+extension:
+  id: workflow
+  name: "AI Engineering Workflow"
+  version: "1.0.0"
+  description: "Adds go, ship, qa, review, verify-backend, and simplify commands for end-to-end Spec Kit delivery"
+  author: "sebastian.sigl"
+  repository: "https://github.com/sesigl/speckit-ai-engineering"
+  license: "MIT"
+  homepage: "https://github.com/sesigl/speckit-ai-engineering"
+
+requires:
+  speckit_version: ">=0.9.0"
+
+provides:
+  commands:
+    - name: speckit.go
+      file: commands/speckit.go.md
+      description: "All-in-one: specify, clarify, plan, and BDD tasks from 1-2 bullet points"
+    - name: speckit.ship
+      file: commands/speckit.ship.md
+      description: "Autonomous ship pipeline: implement → simplify → verify → QA → learnings"
+    - name: speckit.qa
+      file: commands/speckit.qa.md
+      description: "Browser/E2E verification loop with TDD fix protocol"
+    - name: speckit.verify-backend
+      file: commands/speckit.verify-backend.md
+      description: "Diff-driven backend, architecture, and compliance verification"
+    - name: speckit.review
+      file: commands/speckit.review.md
+      description: "Parallel multi-domain security review"
+    - name: speckit.simplify
+      file: commands/speckit.simplify.md
+      description: "Parallel reuse/quality/efficiency review and fix"
+
+tags:
+  - "workflow"
+  - "qa"
+  - "review"
+  - "ship"
+  - "sdd"

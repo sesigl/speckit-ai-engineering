@@ -1,0 +1,28 @@
+schema_version: "1.0"
+
+preset:
+  id: "enhanced-clarify"
+  name: "Enhanced Clarify"
+  version: "1.0.0"
+  description: "Upgrades /speckit.clarify with DDD taxonomy, coach scoring, recommendations, and a 10-question budget while preserving stock hooks"
+  author: "sebastian.sigl"
+  repository: "https://github.com/sesigl/speckit-ai-engineering"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=0.9.0"
+
+provides:
+  templates:
+    - type: "command"
+      name: "speckit.clarify"
+      file: "commands/speckit.clarify.md"
+      description: "Enhanced clarify — coach + DDD + 10 questions + stock hooks"
+      replaces: "speckit.clarify"
+      strategy: "replace"
+
+tags:
+  - "clarify"
+  - "ddd"
+  - "quality"
+  - "workflow"
