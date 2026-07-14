@@ -65,9 +65,13 @@ specify extension remove workflow
 ```bash
 # After editing commands, reinstall into a dogfood project
 cd /path/to/your-project
-specify preset add --dev .../presets/enhanced-clarify --force
-specify extension add --dev .../extensions/workflow --force
+specify preset remove enhanced-clarify   # then re-add
+specify preset add --dev /Users/sebastian.sigl/Private/Workspace/speckit-ai-engineering/presets/enhanced-clarify
+specify extension add --dev /Users/sebastian.sigl/Private/Workspace/speckit-ai-engineering/extensions/workflow --force
 ```
+
+> **Note:** code-review-learner still has a legacy `.opencode/command` dir. Prefer `specify integration upgrade opencode` when ready so installs land in `.opencode/commands`.
+
 
 ## License
 
